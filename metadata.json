@@ -1,0 +1,10 @@
+{
+  "name": "CloudRig OS",
+  "description": "System-wide performance aggregation and hardware lifecycle management for CloudRig.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
